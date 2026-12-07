@@ -1,19 +1,19 @@
 body {
-    background-color: #ffffff;
-    color: #222222;
+    background-color: #FAFAF9;
+    color: #292524;
 }
 
 a {
-    color: #0055aa;
+    color: #3B628C;
 }
 
 @media (prefers-color-scheme: dark) {
     body {
-        background-color: #121212;
-        color: #dddddd;
+        background-color: #242220;
+        color: #e2ded8;
     }
 
     a {
-        color: #8ab4f8;
+        color: #d9b48f;
     }
 }
