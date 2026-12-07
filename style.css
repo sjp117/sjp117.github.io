@@ -1,6 +1,22 @@
+@font-face {
+    font-family: "Korean Serif";
+    src: url("data/fonts/korean_name.woff2") format("woff2");
+    font-weight: 500;
+    font-display: swap;
+    unicode-range: U+BC15, U+C131, U+C900;
+}
+
+
+:lang(ko) {
+    font-family: "Korean Serif", serif;
+    font-weight: 500;
+}
+
 body {
+    font-family: Georgia, serif;
     background-color: #FAFAF9;
-    color: #292524;
+    color: #000000;
+    max-width: 900px;
 }
 
 a {
@@ -9,6 +25,7 @@ a {
 
 @media (prefers-color-scheme: dark) {
     body {
+    font-family: Georgia, serif;
         background-color: #242220;
         color: #e2ded8;
     }
