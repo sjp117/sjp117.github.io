@@ -1,3 +1,8 @@
+:root {
+    /* Enable native browser styling for both light and dark color schemes. */
+    color-scheme: light dark;
+}
+
 @font-face {
     font-family: "Korean Serif";
     src: url("data/fonts/korean_name.woff2") format("woff2");
@@ -19,18 +24,17 @@ body {
     max-width: 900px;
 }
 
-a {
-    color: #3B628C;
-}
-
 @media (prefers-color-scheme: dark) {
     body {
-    font-family: Georgia, serif;
         background-color: #242220;
-        color: #e2ded8;
+        color: #ffffff;
     }
 
     a {
-        color: #d9b48f;
+    color: #d9b48f;
+    }
+
+    a:visited {
+        color: #b8a0b8;
     }
 }
