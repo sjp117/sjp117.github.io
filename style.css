@@ -38,3 +38,9 @@ body {
         color: #b8a0b8;
     }
 }
+
+footer {
+    margin-top: 3rem;
+    font-size: 0.85rem;
+    color: light-dark(#666666, #999999);
+}
